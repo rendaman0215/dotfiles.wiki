@@ -1,12 +1,11 @@
 ## First install
-- Google Chrome
-- postman
-- vscode
+- [Google Chrome](https://www.google.com/intl/ja_jp/chrome/)
+- [postman](https://www.postman.com/downloads/)
+- [Visual Studio Code](https://code.visualstudio.com/download)
 - meeting bar
 - 1password
 - docker
 - clipy
-- iterm2
 - slack
 
 ## Chrome Extentions
